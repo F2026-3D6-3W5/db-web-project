@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="test">Nothing</h1>
+    <script>
+        fetch('http://localhost:5000/api/Author/AuthorId/103')
+        .then(response => response.json())
+        .then(data => {
+            document.getElementById('test').textContent = data.name;
+        });
+    </script>
+</body>
+</html>
